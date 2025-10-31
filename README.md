@@ -94,8 +94,5 @@ jupyter notebook Netflix_ML_Project.ipynb
 This project demonstrates how data analysis + ML can uncover meaningful insights from entertainment data.
 It reflects strong understanding of feature engineering, model building, and evaluation techniques.
 
----
-
-Made with Passion by Yashvi Verma ❤️
 
 ⭐ If you liked this project, don't forget to star the repo!
